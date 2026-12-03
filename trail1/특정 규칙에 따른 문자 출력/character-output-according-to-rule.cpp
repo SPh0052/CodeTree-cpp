@@ -16,7 +16,7 @@ int main() {
             cout << "@ ";
         }
 
-        if(i<3){
+        if(i<N){
             cnt++;
         }
         else{
