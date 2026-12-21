@@ -10,8 +10,8 @@ int main() {
         int N, cnt=0;
         cin >> N;
         int num = N;
-        //for문이면 어떻게 될까
-        while(num >1){
+        //for문으로 바꿔보기
+        for(int num=N; num>1;){
             if(num%2==0){
                 num/=2;
             }
