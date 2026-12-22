@@ -12,7 +12,7 @@ int main() {
             for(int j=0; j<i; j++){
                 sum_val+=arr[j];
             }
-            avg_val = double(sum_val)/i;
+            avg_val = sum_val/double(i);
             break;
         }
 
