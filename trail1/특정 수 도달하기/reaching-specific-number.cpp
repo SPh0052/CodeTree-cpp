@@ -18,8 +18,8 @@ int main() {
 
     }
     cout <<sum_val << " ";
-    cout.precision(1);
     cout << fixed;
+    cout.precision(1);
     cout << avg_val;
     return 0;
 }
