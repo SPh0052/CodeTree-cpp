@@ -3,7 +3,7 @@ using namespace std;
 
 int main() {
     int arr[10], sum_val=0;
-    double avg_val=0;
+    float avg_val=0;
 
     for(int i=0; i<10; i++){
         cin >> arr[i];
