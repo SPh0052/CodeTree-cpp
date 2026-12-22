@@ -9,10 +9,10 @@ int main() {
         cin >> arr[i];
 
         if(arr[i]>=250){
-            avg_val = sum_val/double(i);
             break;
         }
         sum_val+= arr[i];
+        avg_val = sum_val/double(i+1);
     }
 
     cout <<sum_val << " ";
